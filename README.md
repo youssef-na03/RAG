@@ -6,7 +6,7 @@ It parses, chunks, embeds, indexes, and retrieves relevant information from repo
 
 ## 🧠 Architecture
 
-![Architecture Diagram](docs/architecture.png)
+![Architecture Diagram](Documents/RAG/docs/architecture.png)
 
 
 
